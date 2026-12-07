@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PicPDF</string>
+    <string name="title_home">PicPDF</string>
+    <string name="title_editor">Edit &amp; Reorder</string>
+    <string name="title_result">PDF Ready</string>
+
+    <!-- Home screen & Document Scanner -->
+    <string name="home_headline">Convert Images &amp; Docs to PDF</string>
+    <string name="home_subtitle">100% offline processing on your device.</string>
+    <string name="btn_pick_images">Pick images from gallery</string>
+    <string name="btn_scan_document">Scan document</string>
+    <string name="msg_scan_cancelled">Document scan cancelled</string>
+    <string name="msg_scan_failed">Unable to start scanner: %1$s</string>
+    <string name="msg_scan_error_generic">Please check Google Play Services</string>
+    <string name="msg_scan_empty">No document pages were scanned</string>
+
+    <!-- Editor screen -->
+    <string name="editor_hint_drag">Long-press and drag to reorder pages</string>
+    <string name="editor_page_count">Total: %1$d pages</string>
+    <string name="editor_empty_state">No images yet.\nTap "Add images" to get started.</string>
+    <string name="btn_add_images">Add images</string>
+    <string name="btn_create_pdf">Create PDF</string>
+    <string name="cd_page_thumbnail">Page thumbnail preview</string>
+    <string name="cd_rotate_page">Rotate image 90 degrees</string>
+    <string name="cd_delete_page">Delete page</string>
+    <string name="msg_no_images_to_export">Please select at least 1 image to create a PDF</string>
+    <string name="export_progress_text">Creating PDF… Page %1$d/%2$d</string>
+
+    <!-- Result screen -->
+    <string name="result_preview_label">Page 1 preview</string>
+    <string name="cd_pdf_preview">Preview of the first PDF page</string>
+    <string name="result_page_count">%1$d pages</string>
+    <string name="result_meta_separator">•</string>
+    <string name="btn_open_pdf">Open</string>
+    <string name="btn_share_pdf">Share</string>
+    <string name="btn_rename_pdf">Rename</string>
+    <string name="btn_compress_pdf">Compress PDF</string>
+    <string name="btn_new_pdf">New PDF</string>
+    <string name="share_pdf_chooser_title">Share PDF file</string>
+    <string name="msg_no_pdf_viewer">No PDF viewer app found on this device</string>
+    <string name="msg_share_failed">Unable to share PDF file</string>
+    <string name="msg_preview_failed">Unable to render PDF preview</string>
+    <string name="dialog_rename_title">Rename PDF file</string>
+    <string name="dialog_rename_hint">New file name</string>
+    <string name="dialog_action_save">Save</string>
+    <string name="dialog_action_cancel">Cancel</string>
+    <string name="msg_rename_empty">File name cannot be empty</string>
+    <string name="msg_rename_success">Renamed to %1$s</string>
+    <string name="msg_rename_failed">Unable to rename file</string>
+
+    <!-- Compress PDF BottomSheet -->
+    <string name="compress_sheet_title">Compress PDF by size</string>
+    <string name="compress_sheet_subtitle">Automatically reduces JPEG quality and resolution until the target size is met.</string>
+    <string name="compress_input_hint">Maximum size</string>
+    <string name="compress_input_suffix">MB</string>
+    <string name="compress_input_helper">For example: 1, 2.5 or 5 MB</string>
+    <string name="compress_default_mb">2</string>
+    <string name="compress_error_invalid">Please enter a valid size greater than 0</string>
+    <string name="compress_error_too_small">Minimum target size is 0.1 MB</string>
+    <string name="compress_chip_1mb">1 MB</string>
+    <string name="compress_chip_2mb">2 MB</string>
+    <string name="compress_chip_5mb">5 MB</string>
+    <string name="compress_chip_10mb">10 MB</string>
+    <string name="btn_start_compress">Compress</string>
+    <string name="compress_progress_text">Attempt %1$d/%2$d • Page %3$d/%4$d</string>
+    <string name="compress_success_msg">Compressed successfully: %1$s (%2$s)</string>
+    <string name="compress_not_reached_msg">Could not reach %1$s. Saved smallest possible size: %2$s.</string>
+    <string name="compress_cancelled_msg">PDF compression cancelled</string>
+    <string name="compress_failed_msg">Compression failed: %1$s</string>
+
+    <!-- Friendly error messages -->
+    <string name="err_corrupt_image">Image on page %1$d is corrupted or unsupported.</string>
+    <string name="err_out_of_storage">Not enough storage space to save the PDF. Please free up space and try again.</string>
+    <string name="err_permission_denied">Access permission was denied or expired. Please pick the file again.</string>
+    <string name="err_out_of_memory">Not enough memory to process these images. Try lowering quality or using fewer images.</string>
+    <string name="err_export_failed">Failed to create PDF. Please try again.</string>
+    <string name="err_pdf_invalid">Unable to read the source PDF file.</string>
+</resources>

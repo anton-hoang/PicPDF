@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PicPDF</string>
+    <string name="title_home">PicPDF</string>
+    <string name="title_editor">Chỉnh sửa &amp; Sắp xếp</string>
+    <string name="title_result">Xuất PDF thành công</string>
+
+    <!-- Màn hình chính & Quét tài liệu -->
+    <string name="home_headline">Chuyển ảnh &amp; tài liệu sang PDF</string>
+    <string name="home_subtitle">Xử lý hoàn toàn cục bộ trên máy, không cần internet.</string>
+    <string name="btn_pick_images">Chọn ảnh từ thư viện</string>
+    <string name="btn_scan_document">Quét tài liệu</string>
+    <string name="msg_scan_cancelled">Đã hủy quét tài liệu</string>
+    <string name="msg_scan_failed">Không thể mở trình quét tài liệu: %1$s</string>
+    <string name="msg_scan_error_generic">Vui lòng kiểm tra Google Play Services</string>
+    <string name="msg_scan_empty">Không có trang tài liệu nào được quét</string>
+
+    <!-- Màn hình chỉnh sửa -->
+    <string name="editor_hint_drag">Nhấn giữ và kéo thả ảnh để thay đổi thứ tự trang</string>
+    <string name="editor_page_count">Tổng cộng: %1$d trang</string>
+    <string name="editor_empty_state">Chưa có ảnh nào.\nNhấn "Thêm ảnh" để bắt đầu.</string>
+    <string name="btn_add_images">Thêm ảnh</string>
+    <string name="btn_create_pdf">Tạo PDF</string>
+    <string name="cd_page_thumbnail">Ảnh xem trước của trang</string>
+    <string name="cd_rotate_page">Xoay ảnh 90 độ</string>
+    <string name="cd_delete_page">Xóa trang</string>
+    <string name="msg_no_images_to_export">Vui lòng chọn ít nhất 1 ảnh để tạo PDF</string>
+    <string name="export_progress_text">Đang tạo PDF… Trang %1$d/%2$d</string>
+
+    <!-- Màn hình kết quả -->
+    <string name="result_preview_label">Xem trước trang 1</string>
+    <string name="cd_pdf_preview">Ảnh xem trước trang đầu tiên của PDF</string>
+    <string name="result_page_count">%1$d trang</string>
+    <string name="result_meta_separator">•</string>
+    <string name="btn_open_pdf">Mở</string>
+    <string name="btn_share_pdf">Chia sẻ</string>
+    <string name="btn_rename_pdf">Đổi tên</string>
+    <string name="btn_compress_pdf">Nén PDF</string>
+    <string name="btn_new_pdf">Tạo PDF mới</string>
+    <string name="share_pdf_chooser_title">Chia sẻ file PDF</string>
+    <string name="msg_no_pdf_viewer">Không tìm thấy ứng dụng đọc PDF trên thiết bị</string>
+    <string name="msg_share_failed">Không thể chia sẻ file PDF</string>
+    <string name="msg_preview_failed">Không thể tải bản xem trước PDF</string>
+    <string name="dialog_rename_title">Đổi tên file PDF</string>
+    <string name="dialog_rename_hint">Tên file mới</string>
+    <string name="dialog_action_save">Lưu</string>
+    <string name="dialog_action_cancel">Hủy</string>
+    <string name="msg_rename_empty">Tên file không được để trống</string>
+    <string name="msg_rename_success">Đã đổi tên thành %1$s</string>
+    <string name="msg_rename_failed">Không thể đổi tên file</string>
+
+    <!-- BottomSheet Nén PDF tối đa X MB -->
+    <string name="compress_sheet_title">Nén PDF theo dung lượng</string>
+    <string name="compress_sheet_subtitle">Ứng dụng sẽ tự động giảm chất lượng JPEG và độ phân giải cho đến khi đạt dung lượng mong muốn.</string>
+    <string name="compress_input_hint">Dung lượng tối đa</string>
+    <string name="compress_input_suffix">MB</string>
+    <string name="compress_input_helper">Ví dụ: 1, 2.5 hoặc 5 MB</string>
+    <string name="compress_default_mb">2</string>
+    <string name="compress_error_invalid">Vui lòng nhập dung lượng hợp lệ lớn hơn 0</string>
+    <string name="compress_error_too_small">Dung lượng tối thiểu nên từ 0.1 MB trở lên</string>
+    <string name="compress_chip_1mb">1 MB</string>
+    <string name="compress_chip_2mb">2 MB</string>
+    <string name="compress_chip_5mb">5 MB</string>
+    <string name="compress_chip_10mb">10 MB</string>
+    <string name="btn_start_compress">Bắt đầu nén</string>
+    <string name="compress_progress_text">Thử lần %1$d/%2$d • Trang %3$d/%4$d</string>
+    <string name="compress_success_msg">Đã nén thành công: %1$s (%2$s)</string>
+    <string name="compress_not_reached_msg">Không thể nén xuống dưới %1$s. Đã lưu bản nhỏ nhất có thể: %2$s.</string>
+    <string name="compress_cancelled_msg">Đã hủy nén PDF</string>
+    <string name="compress_failed_msg">Nén PDF thất bại: %1$s</string>
+
+    <!-- Thông báo lỗi thân thiện -->
+    <string name="err_corrupt_image">Ảnh ở trang %1$d bị hỏng hoặc không được hỗ trợ.</string>
+    <string name="err_out_of_storage">Thiết bị không đủ dung lượng trống để lưu PDF. Vui lòng giải phóng bộ nhớ và thử lại.</string>
+    <string name="err_permission_denied">Không có quyền truy cập tệp hoặc quyền đã hết hạn. Vui lòng chọn lại ảnh.</string>
+    <string name="err_out_of_memory">Bộ nhớ RAM không đủ để xử lý. Hãy thử giảm chất lượng hoặc chọn ít ảnh hơn.</string>
+    <string name="err_export_failed">Không thể tạo file PDF. Vui lòng thử lại.</string>
+    <string name="err_pdf_invalid">Không thể đọc file PDF nguồn.</string>
+</resources>

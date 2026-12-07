@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Bóng đổ nhẹ phía sau tờ giấy -->
+    <path
+        android:fillColor="#26000000"
+        android:pathData="M35,28 L64,28 L77,41 L77,80 C77,82.8 74.8,85 72,85 L35,85 C32.2,85 30,82.8 30,80 L30,33 C30,30.2 32.2,28 35,28 Z" />
+
+    <!-- Tờ tài liệu trắng có góc gấp phía trên bên phải -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,26 L63,26 L76,39 L76,78 C76,80.8 73.8,83 71,83 L34,83 C31.2,83 29,80.8 29,78 L29,31 C29,28.2 31.2,26 34,26 Z" />
+
+    <!-- Nếp gấp góc tờ giấy -->
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M63,26 L63,36 C63,37.7 64.3,39 66,39 L76,39 Z" />
+
+    <!-- Khung ảnh minh họa bên trong tài liệu (biểu tượng "Pic") -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M37,43 L68,43 C69.1,43 70,43.9 70,45 L70,63 C70,64.1 69.1,65 68,65 L37,65 C35.9,65 35,64.1 35,63 L35,45 C35,43.9 35.9,43 37,43 Z" />
+
+    <!-- Mặt trời trong khung ảnh -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M43.5,48 A3,3 0 1,0 43.5,54 A3,3 0 1,0 43.5,48 Z" />
+
+    <!-- Dãy núi sau (xanh nhạt) -->
+    <path
+        android:fillColor="#64B5F6"
+        android:pathData="M49,65 L58,52 L67,65 Z" />
+
+    <!-- Dãy núi trước (xanh đậm) -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M35,65 L45,54 L54,65 Z" />
+
+    <!-- Nhãn đỏ đặc trưng PDF phía dưới trang -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M37,69 L68,69 C69.7,69 71,70.3 71,72 L71,75 C71,76.7 69.7,78 68,78 L37,78 C35.3,78 34,76.7 34,75 L34,72 C34,70.3 35.3,69 37,69 Z" />
+
+    <!-- Hai vạch trắng nhỏ tượng trưng cho chữ PDF trên nhãn đỏ -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43,72.5 L62,72.5 C62.6,72.5 63,72.9 63,73.5 C63,74.1 62.6,74.5 62,74.5 L43,74.5 C42.4,74.5 42,74.1 42,73.5 C42,72.9 42.4,72.5 43,72.5 Z" />
+</vector>

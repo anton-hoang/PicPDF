@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Biểu tượng đơn sắc (Android 13+ Material You Themed Icon) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M34,26 L63,26 L76,39 L76,78 C76,80.8 73.8,83 71,83 L34,83 C31.2,83 29,80.8 29,78 L29,31 C29,28.2 31.2,26 34,26 Z M62,31 L62,39 L70,39 Z M37,45 L68,45 L68,64 L37,64 Z M37,70 L68,70 L68,76 L37,76 Z" />
+</vector>
