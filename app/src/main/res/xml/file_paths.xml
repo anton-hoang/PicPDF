@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Thư mục lưu PDF tương thích cho Android 7 - 9 (getExternalFilesDir/Documents/PicPDF) -->
+    <external-files-path
+        name="picpdf_documents"
+        path="Documents/PicPDF/" />
+
+    <!-- Thư mục dự phòng trong bộ nhớ nội bộ ứng dụng -->
+    <files-path
+        name="picpdf_internal"
+        path="PicPDF/" />
+
+    <!-- Thư mục cache dùng khi cần chia sẻ file tạm -->
+    <cache-path
+        name="picpdf_cache"
+        path="." />
+</paths>
