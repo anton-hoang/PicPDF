@@ -1,0 +1,76 @@
+plugins {
+    alias(libs.plugins.android.application)
+}
+
+android {
+    namespace 'com.example.picpdf'
+    compileSdk {
+        version = release(37)
+    }
+
+    defaultConfig {
+        applicationId "com.example.picpdf"
+        minSdk 24
+        targetSdk 37
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            optimization {
+                enable false
+            }
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    // Bật ViewBinding để ánh xạ View an toàn, thay thế findViewById
+    buildFeatures {
+        viewBinding true
+    }
+}
+
+dependencies {
+    // Giao diện cơ bản & Material 3
+    implementation libs.appcompat
+    implementation libs.material
+    implementation libs.constraintlayout
+    implementation 'androidx.recyclerview:recyclerview:1.4.0'
+
+    // Activity & Fragment (bản Java, không dùng -ktx)
+    // androidx.activity >= 1.7.0 hỗ trợ Photo Picker (PickMultipleVisualMedia) và EdgeToEdge
+    implementation 'androidx.activity:activity:1.10.1'
+    implementation 'androidx.fragment:fragment:1.8.6'
+
+    // Navigation Component (bản Java) cho mô hình Single-Activity
+    def nav_version = "2.8.9"
+    implementation "androidx.navigation:navigation-fragment:$nav_version"
+    implementation "androidx.navigation:navigation-ui:$nav_version"
+
+    // Kiến trúc MVVM: ViewModel & LiveData (bản Java)
+    def lifecycle_version = "2.8.7"
+    implementation "androidx.lifecycle:lifecycle-viewmodel:$lifecycle_version"
+    implementation "androidx.lifecycle:lifecycle-livedata:$lifecycle_version"
+
+    // Glide hiển thị và tối ưu bộ nhớ khi tải nhiều ảnh
+    implementation 'com.github.bumptech.glide:glide:4.16.0'
+    // Bỏ comment dòng dưới nếu bạn tự định nghĩa @GlideModule
+    // annotationProcessor 'com.github.bumptech.glide:compiler:4.16.0'
+
+    // Đọc thông tin EXIF của ảnh để tự động xoay đúng chiều khi vẽ vào PDF
+    implementation 'androidx.exifinterface:exifinterface:1.4.0'
+
+    // ML Kit Document Scanner (quét tài liệu nhiều trang, tự động cắt viền & bộ lọc)
+    implementation 'com.google.android.gms:play-services-mlkit-document-scanner:16.0.0'
+
+    // Kiểm thử
+    testImplementation libs.junit
+    androidTestImplementation libs.ext.junit
+    androidTestImplementation libs.espresso.core
+}

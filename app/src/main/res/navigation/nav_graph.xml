@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <!-- 1. Màn hình chính: Chọn ảnh bằng Photo Picker & xem lịch sử PDF -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.picpdf.ui.home.HomeFragment"
+        android:label="@string/title_home">
+
+        <!-- Chuyển sang màn hình chỉnh sửa sau khi đã chọn ảnh -->
+        <action
+            android:id="@+id/action_homeFragment_to_editorFragment"
+            app:destination="@id/editorFragment"
+            app:enterAnim="@anim/nav_default_enter_anim"
+            app:exitAnim="@anim/nav_default_exit_anim"
+            app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+            app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+
+    <!-- 2. Màn hình chỉnh sửa: Sắp xếp thứ tự, xoay, xóa ảnh & cấu hình xuất PDF -->
+    <fragment
+        android:id="@+id/editorFragment"
+        android:name="com.example.picpdf.ui.editor.EditorFragment"
+        android:label="@string/title_editor">
+
+        <!-- Chuyển sang màn hình kết quả sau khi tạo PDF thành công -->
+        <action
+            android:id="@+id/action_editorFragment_to_resultFragment"
+            app:destination="@id/resultFragment"
+            app:enterAnim="@anim/nav_default_enter_anim"
+            app:exitAnim="@anim/nav_default_exit_anim"
+            app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+            app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+
+    <!-- 3. Màn hình kết quả: Xem thông tin file PDF, mở file hoặc chia sẻ -->
+    <fragment
+        android:id="@+id/resultFragment"
+        android:name="com.example.picpdf.ui.result.ResultFragment"
+        android:label="@string/title_result">
+
+        <!-- Quay về màn hình chính và xóa sạch back stack trước đó -->
+        <action
+            android:id="@+id/action_resultFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/homeFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+</navigation>
