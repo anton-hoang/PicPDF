@@ -6,8 +6,14 @@
     <string name="title_result">PDF Ready</string>
 
     <!-- Home screen & Document Scanner -->
+    <string name="home_badge_offline">100% OFFLINE • NO WATERMARK</string>
     <string name="home_headline">Convert Images &amp; Docs to PDF</string>
-    <string name="home_subtitle">100% offline processing on your device.</string>
+    <string name="home_subtitle">Fast local conversion on your device with full privacy.</string>
+    <string name="home_section_tools">Smart Tools</string>
+    <string name="home_scan_desc">Auto-crop edges, enhance &amp; scan multi-page docs</string>
+    <string name="home_ai_desc">Ask questions &amp; analyze photos with Gemini AI</string>
+    <string name="home_highlights_title">Why PicPDF?</string>
+    <string name="home_highlights_body">• Drag &amp; drop page reordering and 90° rotation\n• Compress PDF to any target size in MB\n• Instant preview, rename &amp; one-tap sharing</string>
     <string name="btn_pick_images">Pick images from gallery</string>
     <string name="btn_scan_document">Scan document</string>
     <string name="msg_scan_cancelled">Document scan cancelled</string>
@@ -28,6 +34,7 @@
     <string name="export_progress_text">Creating PDF… Page %1$d/%2$d</string>
 
     <!-- Result screen -->
+    <string name="result_ready_banner">PDF created successfully</string>
     <string name="result_preview_label">Page 1 preview</string>
     <string name="cd_pdf_preview">Preview of the first PDF page</string>
     <string name="result_page_count">%1$d pages</string>
@@ -95,4 +102,11 @@
     <string name="chat_err_timeout">Request timed out. Please try again.</string>
     <string name="chat_err_empty_reply">AI did not return a response. Please try again.</string>
     <string name="chat_err_generic">Unable to get a response from AI. Please try again.</string>
+    <string name="btn_copy_code">Copy</string>
+    <string name="btn_copied_code">Copied</string>
+    <string name="msg_code_copied">Code copied to clipboard</string>
+    <string name="code_block_default_lang">CODE</string>
+    <string name="chat_suggest_1">How to compress a PDF smaller?</string>
+    <string name="chat_suggest_2">Tips for clearer document scans</string>
+    <string name="chat_suggest_3">Write a simple C++ example</string>
 </resources>

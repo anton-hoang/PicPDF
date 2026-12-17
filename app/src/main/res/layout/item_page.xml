@@ -5,15 +5,17 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_margin="6dp"
-    app:cardCornerRadius="12dp"
-    app:cardElevation="2dp"
+    app:cardBackgroundColor="?attr/colorSurface"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="1dp"
+    app:strokeColor="?attr/colorOutlineVariant"
     app:strokeWidth="1dp">
 
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content">
 
-        <!-- Ảnh thumbnail tỷ lệ 3:4 (giống trang giấy dọc) -->
+        <!-- Ảnh thumbnail tỷ lệ 3:4 -->
         <ImageView
             android:id="@+id/iv_thumbnail"
             android:layout_width="0dp"
@@ -26,7 +28,7 @@
             app:layout_constraintTop_toTopOf="parent"
             tools:src="@tools:sample/backgrounds/scenic" />
 
-        <!-- Nhãn số thứ tự trang ở góc trên bên trái -->
+        <!-- Nhãn số thứ tự trang nổi gọn gàng -->
         <TextView
             android:id="@+id/tv_page_number"
             android:layout_width="wrap_content"
@@ -47,6 +49,7 @@
             android:id="@+id/layout_actions"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:background="?attr/colorSurfaceVariant"
             android:gravity="center"
             android:orientation="horizontal"
             android:paddingVertical="2dp"
@@ -59,7 +62,7 @@
                 android:id="@+id/btn_rotate"
                 style="@style/Widget.Material3.Button.IconButton"
                 android:layout_width="0dp"
-                android:layout_height="wrap_content"
+                android:layout_height="40dp"
                 android:layout_weight="1"
                 android:contentDescription="@string/cd_rotate_page"
                 app:icon="@drawable/ic_rotate_right"
@@ -69,7 +72,7 @@
                 android:id="@+id/btn_delete"
                 style="@style/Widget.Material3.Button.IconButton"
                 android:layout_width="0dp"
-                android:layout_height="wrap_content"
+                android:layout_height="40dp"
                 android:layout_weight="1"
                 android:contentDescription="@string/cd_delete_page"
                 app:icon="@drawable/ic_delete"

@@ -92,6 +92,10 @@ public class ChatFragment extends Fragment {
 
         binding.btnRemoveImage.setOnClickListener(v -> viewModel.clearPendingImage());
 
+        binding.chipSuggest1.setOnClickListener(v -> viewModel.sendMessage(binding.chipSuggest1.getText().toString()));
+        binding.chipSuggest2.setOnClickListener(v -> viewModel.sendMessage(binding.chipSuggest2.getText().toString()));
+        binding.chipSuggest3.setOnClickListener(v -> viewModel.sendMessage(binding.chipSuggest3.getText().toString()));
+
         binding.btnSend.setOnClickListener(v -> triggerSend());
 
         binding.etMessage.setOnEditorActionListener((v, actionId, event) -> {
@@ -122,6 +126,8 @@ public class ChatFragment extends Fragment {
             if (binding == null || messages == null) {
                 return;
             }
+            // Chỉ hiển thị gợi ý nhanh khi mới có lời chào ban đầu
+            binding.scrollSuggestions.setVisibility(messages.size() <= 1 ? View.VISIBLE : View.GONE);
             chatAdapter.submitList(messages, () -> {
                 if (binding != null && !messages.isEmpty()) {
                     binding.rvMessages.smoothScrollToPosition(messages.size() - 1);

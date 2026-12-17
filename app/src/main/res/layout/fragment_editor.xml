@@ -6,37 +6,48 @@
     android:layout_height="match_parent"
     tools:context=".ui.editor.EditorFragment">
 
-    <!-- Thanh thông tin tổng số trang & hướng dẫn kéo thả -->
-    <LinearLayout
+    <!-- Thanh tóm tắt dạng thẻ bo tròn hiện đại -->
+    <com.google.android.material.card.MaterialCardView
         android:id="@+id/layout_header"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:paddingHorizontal="16dp"
-        android:paddingTop="12dp"
-        android:paddingBottom="8dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="8dp"
+        app:cardBackgroundColor="?attr/colorSurfaceVariant"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="0dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent">
+        app:layout_constraintTop_toTopOf="parent"
+        app:strokeWidth="0dp">
 
-        <TextView
-            android:id="@+id/tv_page_count"
-            android:layout_width="wrap_content"
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:textAppearance="?attr/textAppearanceTitleSmall"
-            tools:text="Tổng cộng: 5 trang" />
+            android:orientation="vertical"
+            android:paddingHorizontal="14dp"
+            android:paddingVertical="10dp">
 
-        <TextView
-            android:id="@+id/tv_drag_hint"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="2dp"
-            android:text="@string/editor_hint_drag"
-            android:textAppearance="?attr/textAppearanceBodySmall"
-            android:textColor="?attr/colorOnSurfaceVariant" />
-    </LinearLayout>
+            <TextView
+                android:id="@+id/tv_page_count"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceTitleSmall"
+                android:textStyle="bold"
+                tools:text="Tổng cộng: 5 trang" />
 
-    <!-- Danh sách thumbnail dạng lưới (GridLayoutManager) -->
+            <TextView
+                android:id="@+id/tv_drag_hint"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/editor_hint_drag"
+                android:textAppearance="?attr/textAppearanceBodySmall"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Danh sách thumbnail dạng lưới -->
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/rv_pages"
         android:layout_width="0dp"
@@ -74,7 +85,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent" />
 
-    <!-- Thanh tiến độ xuất PDF (chỉ hiện khi đang xuất) -->
+    <!-- Thanh tiến độ xuất PDF -->
     <LinearLayout
         android:id="@+id/layout_export_progress"
         android:layout_width="0dp"
@@ -100,10 +111,11 @@
             android:id="@+id/progress_export"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="6dp" />
+            android:layout_marginTop="6dp"
+            app:trackCornerRadius="4dp" />
     </LinearLayout>
 
-    <!-- Thanh nút hành động dưới cùng -->
+    <!-- Thanh nút hành động bo tròn dạng Pill -->
     <LinearLayout
         android:id="@+id/layout_bottom_actions"
         android:layout_width="0dp"
@@ -120,19 +132,22 @@
             android:id="@+id/btn_add_images"
             style="@style/Widget.Material3.Button.TonalButton"
             android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_marginEnd="8dp"
+            android:layout_height="52dp"
+            android:layout_marginEnd="6dp"
             android:layout_weight="1"
             android:text="@string/btn_add_images"
+            app:cornerRadius="26dp"
             app:icon="@drawable/ic_add_photo" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btn_create_pdf"
             android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="8dp"
+            android:layout_height="52dp"
+            android:layout_marginStart="6dp"
             android:layout_weight="1"
             android:text="@string/btn_create_pdf"
+            android:textStyle="bold"
+            app:cornerRadius="26dp"
             app:icon="@drawable/ic_picture_as_pdf" />
     </LinearLayout>
 

@@ -1,52 +1,62 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Bảng màu Material 3 - Tông chính Xanh Dương (Light) -->
-    <color name="md_theme_light_primary">#1565C0</color>
+    <!-- Bảng màu Material 3 hiện đại - Tông Xanh Dương Cobalt (Light) -->
+    <color name="md_theme_light_primary">#1A56DB</color>
     <color name="md_theme_light_onPrimary">#FFFFFF</color>
-    <color name="md_theme_light_primaryContainer">#D6E3FF</color>
-    <color name="md_theme_light_onPrimaryContainer">#001B3E</color>
+    <color name="md_theme_light_primaryContainer">#DBEAFE</color>
+    <color name="md_theme_light_onPrimaryContainer">#0B2559</color>
 
-    <color name="md_theme_light_secondary">#555F71</color>
+    <color name="md_theme_light_secondary">#4B5C7A</color>
     <color name="md_theme_light_onSecondary">#FFFFFF</color>
-    <color name="md_theme_light_secondaryContainer">#D9E3F8</color>
-    <color name="md_theme_light_onSecondaryContainer">#121C2B</color>
+    <color name="md_theme_light_secondaryContainer">#E2ECFF</color>
+    <color name="md_theme_light_onSecondaryContainer">#11203B</color>
 
-    <color name="md_theme_light_tertiary">#6F5575</color>
+    <color name="md_theme_light_tertiary">#6D4AFF</color>
     <color name="md_theme_light_onTertiary">#FFFFFF</color>
+    <color name="md_theme_light_tertiaryContainer">#EAE4FF</color>
+    <color name="md_theme_light_onTertiaryContainer">#210D66</color>
 
-    <color name="md_theme_light_background">#F9F9FF</color>
-    <color name="md_theme_light_onBackground">#191C20</color>
-    <color name="md_theme_light_surface">#F9F9FF</color>
-    <color name="md_theme_light_onSurface">#191C20</color>
-    <color name="md_theme_light_surfaceVariant">#E0E2EC</color>
-    <color name="md_theme_light_onSurfaceVariant">#44474E</color>
-    <color name="md_theme_light_outline">#74777F</color>
+    <color name="md_theme_light_background">#F5F7FC</color>
+    <color name="md_theme_light_onBackground">#111827</color>
+    <color name="md_theme_light_surface">#F5F7FC</color>
+    <color name="md_theme_light_onSurface">#111827</color>
+    <color name="md_theme_light_surfaceVariant">#E6ECF7</color>
+    <color name="md_theme_light_onSurfaceVariant">#475569</color>
+    <color name="md_theme_light_outline">#CBD5E1</color>
+    <color name="md_theme_light_outlineVariant">#DCE3F0</color>
 
-    <color name="md_theme_light_error">#BA1A1A</color>
+    <color name="md_theme_light_error">#DC2626</color>
     <color name="md_theme_light_onError">#FFFFFF</color>
 
-    <!-- Bảng màu Material 3 - Tông chính Xanh Dương (Dark) -->
-    <color name="md_theme_dark_primary">#A8C7FA</color>
-    <color name="md_theme_dark_onPrimary">#003063</color>
-    <color name="md_theme_dark_primaryContainer">#00468C</color>
-    <color name="md_theme_dark_onPrimaryContainer">#D6E3FF</color>
+    <!-- Bảng màu Material 3 hiện đại - Tông Xanh Dương (Dark) -->
+    <color name="md_theme_dark_primary">#93C5FD</color>
+    <color name="md_theme_dark_onPrimary">#0A2558</color>
+    <color name="md_theme_dark_primaryContainer">#1E3A8A</color>
+    <color name="md_theme_dark_onPrimaryContainer">#DBEAFE</color>
 
-    <color name="md_theme_dark_secondary">#BDC7DC</color>
-    <color name="md_theme_dark_onSecondary">#273141</color>
-    <color name="md_theme_dark_secondaryContainer">#3E4759</color>
-    <color name="md_theme_dark_onSecondaryContainer">#D9E3F8</color>
+    <color name="md_theme_dark_secondary">#B4C5E4</color>
+    <color name="md_theme_dark_onSecondary">#1F2E47</color>
+    <color name="md_theme_dark_secondaryContainer">#2A3A57</color>
+    <color name="md_theme_dark_onSecondaryContainer">#E2ECFF</color>
 
-    <color name="md_theme_dark_tertiary">#DBBCE0</color>
-    <color name="md_theme_dark_onTertiary">#3E2845</color>
+    <color name="md_theme_dark_tertiary">#C4B5FD</color>
+    <color name="md_theme_dark_onTertiary">#2E1065</color>
+    <color name="md_theme_dark_tertiaryContainer">#4C1D95</color>
+    <color name="md_theme_dark_onTertiaryContainer">#EDE9FE</color>
 
-    <color name="md_theme_dark_background">#111318</color>
-    <color name="md_theme_dark_onBackground">#E2E2E9</color>
-    <color name="md_theme_dark_surface">#111318</color>
-    <color name="md_theme_dark_onSurface">#E2E2E9</color>
-    <color name="md_theme_dark_surfaceVariant">#44474E</color>
-    <color name="md_theme_dark_onSurfaceVariant">#C4C6D0</color>
-    <color name="md_theme_dark_outline">#8E9099</color>
+    <color name="md_theme_dark_background">#0E121B</color>
+    <color name="md_theme_dark_onBackground">#F1F5F9</color>
+    <color name="md_theme_dark_surface">#0E121B</color>
+    <color name="md_theme_dark_onSurface">#F1F5F9</color>
+    <color name="md_theme_dark_surfaceVariant">#1C2434</color>
+    <color name="md_theme_dark_onSurfaceVariant">#94A3B8</color>
+    <color name="md_theme_dark_outline">#334155</color>
+    <color name="md_theme_dark_outlineVariant">#263145</color>
 
-    <color name="md_theme_dark_error">#FFB4AB</color>
-    <color name="md_theme_dark_onError">#690005</color>
+    <color name="md_theme_dark_error">#FCA5A5</color>
+    <color name="md_theme_dark_onError">#7F1D1D</color>
+
+    <!-- Màu nhấn phụ cho Success badge & Hero card -->
+    <color name="picpdf_success">#16A34A</color>
+    <color name="picpdf_success_container">#DCFCE7</color>
 </resources>

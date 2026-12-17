@@ -6,8 +6,14 @@
     <string name="title_result">Xuất PDF thành công</string>
 
     <!-- Màn hình chính & Quét tài liệu -->
+    <string name="home_badge_offline">100% OFFLINE • KHÔNG WATERMARK</string>
     <string name="home_headline">Chuyển ảnh &amp; tài liệu sang PDF</string>
-    <string name="home_subtitle">Xử lý hoàn toàn cục bộ trên máy, không cần internet.</string>
+    <string name="home_subtitle">Xử lý nhanh trực tiếp trên máy, bảo mật tuyệt đối.</string>
+    <string name="home_section_tools">Công cụ thông minh</string>
+    <string name="home_scan_desc">Tự bắt viền, lọc đen trắng &amp; quét nhiều trang</string>
+    <string name="home_ai_desc">Hỏi đáp &amp; phân tích ảnh cùng Trợ lý Gemini</string>
+    <string name="home_highlights_title">Điểm nổi bật của PicPDF</string>
+    <string name="home_highlights_body">• Kéo thả sắp xếp thứ tự trang &amp; xoay 90° trực quan\n• Nén file PDF xuống đúng dung lượng MB mong muốn\n• Xem trước, đổi tên và chia sẻ nhanh chỉ 1 chạm</string>
     <string name="btn_pick_images">Chọn ảnh từ thư viện</string>
     <string name="btn_scan_document">Quét tài liệu</string>
     <string name="msg_scan_cancelled">Đã hủy quét tài liệu</string>
@@ -28,6 +34,7 @@
     <string name="export_progress_text">Đang tạo PDF… Trang %1$d/%2$d</string>
 
     <!-- Màn hình kết quả -->
+    <string name="result_ready_banner">Đã xuất file PDF thành công</string>
     <string name="result_preview_label">Xem trước trang 1</string>
     <string name="cd_pdf_preview">Ảnh xem trước trang đầu tiên của PDF</string>
     <string name="result_page_count">%1$d trang</string>
@@ -95,4 +102,11 @@
     <string name="chat_err_timeout">Hết thời gian chờ phản hồi. Vui lòng thử lại.</string>
     <string name="chat_err_empty_reply">AI chưa trả về nội dung. Vui lòng thử lại.</string>
     <string name="chat_err_generic">Không thể nhận phản hồi từ AI. Vui lòng thử lại.</string>
+    <string name="btn_copy_code">Sao chép</string>
+    <string name="btn_copied_code">Đã chép</string>
+    <string name="msg_code_copied">Đã sao chép mã nguồn</string>
+    <string name="code_block_default_lang">CODE</string>
+    <string name="chat_suggest_1">Cách nén PDF nhỏ nhất?</string>
+    <string name="chat_suggest_2">Mẹo chụp tài liệu rõ nét</string>
+    <string name="chat_suggest_3">Viết code C++ nhập 1 số</string>
 </resources>
