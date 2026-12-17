@@ -38,6 +38,7 @@
   - Chạy nền trên `ExecutorService`, lưu file qua **MediaStore** (`Downloads/PicPDF` trên Android 10+) và thư mục tương thích trên Android 7–9.
 - **Nén PDF tối đa X MB:** Thuật toán lặp giảm dần độ phân giải và chất lượng JPEG qua `PdfCompressor` + giao diện `CompressPdfBottomSheet` (có thanh tiến độ & hỗ trợ hủy).
 - **Màn hình kết quả đầy đủ:** Xem trước trang đầu bằng `PdfRenderer` trên luồng nền, **Mở** (`ACTION_VIEW`), **Chia sẻ** (`ACTION_SEND` + `FileProvider`), **Đổi tên** (`MaterialAlertDialogBuilder`) và **Tạo PDF mới**.
+- **Trợ lý AI Gemini (hỗ trợ văn bản & hình ảnh):** Tích hợp `ChatFragment` dùng Gemini API (`gemini-3.5-flash-lite`) cho phép hỏi đáp nhiều lượt và đính kèm ảnh để AI phân tích; API key được đọc an toàn từ `local.properties` (không lưu trong Git).
 - **Giao diện hiện đại & Đa ngôn ngữ:** Material 3 tông xanh dương hỗ trợ **Sáng / Tối** (`values` & `values-night`), hỗ trợ **Tiếng Việt** (`values-vi`) và **Tiếng Anh** (`values`).
 
 ---
@@ -90,8 +91,12 @@ app/src/main/java/com/example/picpdf
    git clone https://github.com/anton-hoang/PicPDF.git
    ```
 2. Mở thư mục `PicPDF` bằng **Android Studio** (JDK 11+).
-3. Nhấn **Sync Project with Gradle Files** để tải các thư viện.
-4. Chọn thiết bị Android (API 24+) hoặc máy ảo có Google Play Services rồi nhấn **Run ▶**.
+3. Thêm Gemini API key của bạn vào file `local.properties` (file này đã được `.gitignore` ẩn khỏi Git):
+   ```properties
+   GEMINI_API_KEY=your_gemini_api_key_here
+   ```
+4. Nhấn **Sync Project with Gradle Files** để tải các thư viện và sinh `BuildConfig.GEMINI_API_KEY`.
+5. Chọn thiết bị Android (API 24+) hoặc máy ảo có Google Play Services rồi nhấn **Run ▶**.
 
 ### Xuất file APK để cài đặt cho nhiều người dùng
 1. Trong Android Studio: **Build → Generate Signed App Bundle / APK… → APK**.
