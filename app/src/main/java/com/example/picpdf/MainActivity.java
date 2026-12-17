@@ -35,10 +35,12 @@ public class MainActivity extends AppCompatActivity {
         binding = ActivityMainBinding.inflate(getLayoutInflater());
         setContentView(binding.getRoot());
 
-        // Tự động căn lề tránh thanh trạng thái (Status Bar) và thanh điều hướng (Navigation Bar)
+        // Tự động căn lề tránh thanh trạng thái, thanh điều hướng và bàn phím ảo (IME) khi bật Edge-to-Edge
         ViewCompat.setOnApplyWindowInsetsListener(binding.main, (v, insets) -> {
-            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
+            Insets bars = insets.getInsets(
+                    WindowInsetsCompat.Type.systemBars() | WindowInsetsCompat.Type.ime()
+            );
+            v.setPadding(bars.left, bars.top, bars.right, bars.bottom);
             return insets;
         });
 

@@ -2,6 +2,14 @@ plugins {
     alias(libs.plugins.android.application)
 }
 
+// Đọc GEMINI_API_KEY từ local.properties (không đẩy key lên Git)
+def localProps = new Properties()
+def localPropsFile = rootProject.file("local.properties")
+if (localPropsFile.exists()) {
+    localPropsFile.withInputStream { localProps.load(it) }
+}
+def geminiApiKey = localProps.getProperty("GEMINI_API_KEY", "")
+
 android {
     namespace 'com.example.picpdf'
     compileSdk {
@@ -13,9 +21,12 @@ android {
         minSdk 24
         targetSdk 37
         versionCode 1
-        versionName "1.0"
+        versionName "1.1"
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        // Nạp API key vào BuildConfig.GEMINI_API_KEY lúc biên dịch
+        buildConfigField "String", "GEMINI_API_KEY", "\"${geminiApiKey}\""
     }
 
     buildTypes {
@@ -30,9 +41,10 @@ android {
         targetCompatibility JavaVersion.VERSION_11
     }
 
-    // Bật ViewBinding để ánh xạ View an toàn, thay thế findViewById
+    // Bật ViewBinding và BuildConfig (để đọc GEMINI_API_KEY từ local.properties)
     buildFeatures {
         viewBinding true
+        buildConfig true
     }
 }
 

@@ -18,6 +18,15 @@
             app:exitAnim="@anim/nav_default_exit_anim"
             app:popEnterAnim="@anim/nav_default_pop_enter_anim"
             app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+
+        <!-- Mở màn hình Trợ lý AI Chat (Gemini) -->
+        <action
+            android:id="@+id/action_homeFragment_to_chatFragment"
+            app:destination="@id/chatFragment"
+            app:enterAnim="@anim/nav_default_enter_anim"
+            app:exitAnim="@anim/nav_default_exit_anim"
+            app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+            app:popExitAnim="@anim/nav_default_pop_exit_anim" />
     </fragment>
 
     <!-- 2. Màn hình chỉnh sửa: Sắp xếp thứ tự, xoay, xóa ảnh & cấu hình xuất PDF -->
@@ -49,5 +58,11 @@
             app:popUpTo="@id/homeFragment"
             app:popUpToInclusive="true" />
     </fragment>
+
+    <!-- 4. Màn hình Trợ lý AI Chat (Gemini) -->
+    <fragment
+        android:id="@+id/chatFragment"
+        android:name="com.example.picpdf.ui.chat.ChatFragment"
+        android:label="@string/title_ai_chat" />
 
 </navigation>

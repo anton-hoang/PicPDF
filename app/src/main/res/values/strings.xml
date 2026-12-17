@@ -76,4 +76,23 @@
     <string name="err_out_of_memory">Not enough memory to process these images. Try lowering quality or using fewer images.</string>
     <string name="err_export_failed">Failed to create PDF. Please try again.</string>
     <string name="err_pdf_invalid">Unable to read the source PDF file.</string>
+
+    <!-- AI Chat Box (Gemini) -->
+    <string name="title_ai_chat">AI Assistant</string>
+    <string name="btn_ai_chat">Ask AI Assistant</string>
+    <string name="chat_welcome_message">Hi! I am the PicPDF AI Assistant powered by Gemini. Ask me anything!</string>
+    <string name="chat_input_hint">Ask a question…</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_attach_image">Attach image</string>
+    <string name="cd_remove_image">Remove attached image</string>
+    <string name="cd_attached_image_preview">Attached image preview</string>
+    <string name="chat_default_image_prompt">Please describe or explain the content of this image.</string>
+    <string name="chat_ai_typing">AI is thinking…</string>
+    <string name="chat_err_missing_key">Gemini API key is missing. Please add GEMINI_API_KEY to local.properties.</string>
+    <string name="chat_err_invalid_key">Invalid or unauthorized Gemini API key. Please check your key.</string>
+    <string name="chat_err_rate_limit">Too many requests. Please wait a moment and try again.</string>
+    <string name="chat_err_no_internet">No internet connection. Please check your network and try again.</string>
+    <string name="chat_err_timeout">Request timed out. Please try again.</string>
+    <string name="chat_err_empty_reply">AI did not return a response. Please try again.</string>
+    <string name="chat_err_generic">Unable to get a response from AI. Please try again.</string>
 </resources>

@@ -132,6 +132,13 @@ public class HomeFragment extends Fragment {
         );
 
         binding.btnScanDocument.setOnClickListener(v -> startDocumentScan());
+
+        binding.btnAiChat.setOnClickListener(v -> {
+            if (isAdded()) {
+                NavHostFragment.findNavController(this)
+                        .navigate(R.id.action_homeFragment_to_chatFragment);
+            }
+        });
     }
 
     /**
