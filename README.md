@@ -18,8 +18,14 @@
 
 ## Giao diện & Luồng sử dụng
 
+### 1. Luồng chuyển đổi Ảnh & Tài liệu sang PDF (Home → Editor → Result)
 <p align="center">
-  <img src="docs/images/screens_preview.png" alt="PicPDF Screens Preview" width="100%" />
+  <img src="docs/images/screens_preview.png" alt="PicPDF Modern Material 3 Workflow" width="100%" />
+</p>
+
+### 2. Trợ lý AI Gemini (Đính kèm ảnh + Markdown & Copy Code) & Nén PDF tối đa X MB
+<p align="center">
+  <img src="docs/images/ai_chat_preview.png" alt="PicPDF AI Chat and Compress PDF" width="90%" />
 </p>
 
 ---
@@ -38,8 +44,8 @@
   - Chạy nền trên `ExecutorService`, lưu file qua **MediaStore** (`Downloads/PicPDF` trên Android 10+) và thư mục tương thích trên Android 7–9.
 - **Nén PDF tối đa X MB:** Thuật toán lặp giảm dần độ phân giải và chất lượng JPEG qua `PdfCompressor` + giao diện `CompressPdfBottomSheet` (có thanh tiến độ & hỗ trợ hủy).
 - **Màn hình kết quả đầy đủ:** Xem trước trang đầu bằng `PdfRenderer` trên luồng nền, **Mở** (`ACTION_VIEW`), **Chia sẻ** (`ACTION_SEND` + `FileProvider`), **Đổi tên** (`MaterialAlertDialogBuilder`) và **Tạo PDF mới**.
-- **Trợ lý AI Gemini (hỗ trợ văn bản & hình ảnh):** Tích hợp `ChatFragment` dùng Gemini API (`gemini-3.5-flash-lite`) cho phép hỏi đáp nhiều lượt và đính kèm ảnh để AI phân tích; API key được đọc an toàn từ `local.properties` (không lưu trong Git).
-- **Giao diện hiện đại & Đa ngôn ngữ:** Material 3 tông xanh dương hỗ trợ **Sáng / Tối** (`values` & `values-night`), hỗ trợ **Tiếng Việt** (`values-vi`) và **Tiếng Anh** (`values`).
+- **Trợ lý AI Gemini (hỗ trợ văn bản, hình ảnh & Markdown):** Tích hợp `ChatFragment` dùng Gemini API (`gemini-3.5-flash-lite`) cho phép hỏi đáp nhiều lượt, đính kèm ảnh để AI phân tích, gợi ý câu hỏi nhanh và **render Markdown đẹp** (tiêu đề, danh sách, in đậm/nghiêng, **khung code tối màu có nút Sao chép**); API key được đọc an toàn từ `local.properties` (không lưu trong Git).
+- **Giao diện Material 3 hiện đại & Đa ngôn ngữ:** Thiết kế Hero Gradient + lưới Bento, nút Pill bo tròn, hỗ trợ **Sáng / Tối** (`values` & `values-night`), hỗ trợ **Tiếng Việt** (`values-vi`) và **Tiếng Anh** (`values`).
 
 ---
 
